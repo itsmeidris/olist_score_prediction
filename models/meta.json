@@ -1,0 +1,167 @@
+{
+  "best_model": "Random Forest",
+  "best_params": {
+    "max_depth": 12,
+    "min_samples_leaf": 5
+  },
+  "num_features": [
+    "price",
+    "freight_value",
+    "freight_ratio",
+    "n_items",
+    "delivery_days",
+    "estimated_days",
+    "delay_days",
+    "product_weight_g",
+    "product_volume_cm3",
+    "product_photos_qty",
+    "payment_installments"
+  ],
+  "cat_features": [
+    "payment_type",
+    "customer_state",
+    "category_group"
+  ],
+  "options": {
+    "payment_type": [
+      "boleto",
+      "credit_card",
+      "debit_card",
+      "voucher"
+    ],
+    "customer_state": [
+      "AC",
+      "AL",
+      "AM",
+      "AP",
+      "BA",
+      "CE",
+      "DF",
+      "ES",
+      "GO",
+      "MA",
+      "MG",
+      "MS",
+      "MT",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RO",
+      "RR",
+      "RS",
+      "SC",
+      "SE",
+      "SP",
+      "TO"
+    ],
+    "category_group": [
+      "automotivo",
+      "bebes",
+      "beleza_saude",
+      "brinquedos",
+      "cama_mesa_banho",
+      "cool_stuff",
+      "eletronicos",
+      "esporte_lazer",
+      "ferramentas_jardim",
+      "informatica_acessorios",
+      "moveis_decoracao",
+      "other",
+      "perfumaria",
+      "relogios_presentes",
+      "telefonia",
+      "utilidades_domesticas"
+    ]
+  },
+  "defaults": {
+    "price": 86.25,
+    "freight_value": 17.16,
+    "freight_ratio": 0.22437395659432388,
+    "n_items": 1.0,
+    "delivery_days": 10.206059027777778,
+    "estimated_days": 23.229155092592592,
+    "delay_days": -11.973049768518518,
+    "product_weight_g": 700.0,
+    "product_volume_cm3": 6384.0,
+    "product_photos_qty": 2.0,
+    "payment_installments": 2.0
+  },
+  "ranges": {
+    "price": [
+      11.99,
+      990.0
+    ],
+    "freight_value": [
+      7.39,
+      104.11310000000013
+    ],
+    "freight_ratio": [
+      0.02523605355575066,
+      1.4555716665570793
+    ],
+    "n_items": [
+      1.0,
+      3.0
+    ],
+    "delivery_days": [
+      1.8224490740740742,
+      45.85277928240744
+    ],
+    "estimated_days": [
+      6.062882291666667,
+      50.20507789351852
+    ],
+    "delay_days": [
+      -35.1519087962963,
+      18.740757754629673
+    ],
+    "product_weight_g": [
+      76.07000000000005,
+      18250.0
+    ],
+    "product_volume_cm3": [
+      352.0,
+      112320.0
+    ],
+    "product_photos_qty": [
+      1.0,
+      8.0
+    ],
+    "payment_installments": [
+      1.0,
+      10.0
+    ]
+  },
+  "test_metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.706,
+      "Precision": 0.8574,
+      "Recall": 0.7527,
+      "F1": 0.8017,
+      "Macro F1": 0.617,
+      "ROC-AUC": 0.693
+    },
+    "Decision Tree": {
+      "Accuracy": 0.7589,
+      "Precision": 0.8526,
+      "Recall": 0.8398,
+      "F1": 0.8461,
+      "Macro F1": 0.6449,
+      "ROC-AUC": 0.6905
+    },
+    "Random Forest": {
+      "Accuracy": 0.7703,
+      "Precision": 0.8517,
+      "Recall": 0.8585,
+      "F1": 0.8551,
+      "Macro F1": 0.6508,
+      "ROC-AUC": 0.7056
+    }
+  },
+  "n_orders": 95824,
+  "good_review_share": 0.7893220904992486
+}
